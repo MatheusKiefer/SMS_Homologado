@@ -3,8 +3,9 @@
 Landing page comercial para apresentação dos serviços SMS, RCS e e-mail, com formulário de contato integrado à plataforma One360 para criação de oportunidades.
 
 - **Produção:** https://smshomologado.com.br
-- **Versão estável:** `v1.0.0` (02/12/2026)
-- **Commit de referência:** `215d378`
+- **Versão em produção:** `v1.0.1` (02/12/2026)
+- **Commit de referência do código:** `e4a3dbf`
+- **Versão anterior:** `v1.0.0`
 - **Hospedagem:** KingHost
 
 ## Arquitetura
