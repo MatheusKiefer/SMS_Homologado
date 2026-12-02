@@ -18,14 +18,15 @@ const QUEUE_ID = Number(process.env.ONE360_QUEUE_ID);
 const PIPELINE_ID = Number(process.env.ONE360_PIPELINE_ID);
 const STAGE_ID = Number(process.env.ONE360_STAGE_ID);
 const RESPONSIBLE_ID = Number(process.env.ONE360_RESPONSIBLE_ID);
+const PUBLIC_DIR = process.env.PUBLIC_DIR || __dirname;
 
 app.disable("x-powered-by");
 app.use(express.json({ limit: "16kb" }));
-app.use("/css", express.static(path.join(__dirname, "css")));
-app.use("/js", express.static(path.join(__dirname, "js")));
-app.use("/img", express.static(path.join(__dirname, "img")));
+app.use("/css", express.static(path.join(PUBLIC_DIR, "css")));
+app.use("/js", express.static(path.join(PUBLIC_DIR, "js")));
+app.use("/img", express.static(path.join(PUBLIC_DIR, "img")));
 
-app.get("/", (req, res) => res.sendFile(path.join(__dirname, "index.html")));
+app.get("/", (req, res) => res.sendFile(path.join(PUBLIC_DIR, "index.html")));
 app.get("/api/health", (req, res) => {
     res.json({
         status: "online",
