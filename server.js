@@ -7,6 +7,8 @@ const crypto = require("node:crypto");
 const rateLimit = require("express-rate-limit");
 
 const app = express();
+app.set("trust proxy", 1);
+
 const PORT = Number(process.env.PORT_SERVER || process.env.PORT) || 3000;
 const HOST = process.env.HOST || (process.env.PORT_SERVER ? "0.0.0.0" : "127.0.0.1");
 const ONE360_BASE_URL = process.env.ONE360_BASE_URL;
