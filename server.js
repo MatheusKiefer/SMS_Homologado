@@ -244,7 +244,7 @@ app.post("/api/leads", limitadorLeads, async (req, res) => {
         fkPipeline: PIPELINE_ID,
         fkStage: STAGE_ID,
         responsableid: RESPONSIBLE_ID,
-        title: `Lead - ${nome}`,
+        title: nome,
         mainphone: telefone,
         mainmail: emailCliente,
         description: [
